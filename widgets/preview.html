@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المعاينة الخارجية</title>
+    <link rel="stylesheet" href="../css/shared.css">
+    <style>
+        body {
+            background-color: #F5F7FB;
+            padding: 16px;
+            font-size: 13px;
+            line-height: 1.7;
+        }
+        .preview-badge {
+            display: inline-block;
+            font-size: 11px;
+            font-weight: 700;
+            line-height: 1.6;
+            padding: 3px 8px;
+            border-radius: 999px;
+            background-color: #E1F3EF;
+            color: #172B44;
+            margin-bottom: 8px;
+        }
+        h1 {
+            font-size: 18px;
+            line-height: 1.3;
+            letter-spacing: -1px;
+            margin-bottom: 8px;
+        }
+        p {
+            font-size: 13px;
+            color: #526477;
+            margin-bottom: 12px;
+        }
+        iframe {
+            width: 100%;
+            height: 190px;
+            border: 1px solid #D7E0EA;
+            border-radius: 10px;
+            background-color: #FFFFFF;
+            display: block;
+        }
+        @media (max-width: 400px) {
+            body { padding: 12px; }
+            h1 { font-size: 16px; }
+            iframe { height: 240px; }
+        }
+    </style>
+</head>
+<body>
+    <span class="preview-badge">مساحة معاينة</span>
+    <h1>من درس إلى تجربة</h1>
+    <p>افتح إحدى الوجهات من بطاقة الدرس.</p>
+    <iframe src="session-card.html" title="بطاقة الدرس"></iframe>
+</body>
+</html>

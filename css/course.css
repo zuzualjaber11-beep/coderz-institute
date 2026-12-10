@@ -1,0 +1,211 @@
+.breadcrumb {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 13px;
+    color: var(--text-muted);
+    padding: 40px 0 20px;
+}
+
+.breadcrumb a {
+    color: var(--text-muted);
+    text-decoration: none;
+}
+
+.breadcrumb a:hover {
+    color: var(--primary);
+}
+
+.course-hero {
+    padding-bottom: 32px;
+}
+
+.course-hero h1 {
+    font-size: 40px;
+    line-height: 1.3;
+    margin: 12px 0;
+}
+
+.course-hero p {
+    font-size: 16px;
+    color: var(--text-muted);
+    max-width: 720px;
+}
+
+.course-layout {
+    display: grid;
+    grid-template-columns: 1fr 320px;
+    gap: 32px;
+    align-items: start;
+}
+
+.summary-card {
+    position: sticky;
+    top: 24px;
+}
+
+.price-tag {
+    font-size: 44px;
+    line-height: 1.2;
+    font-weight: 700;
+    margin: 20px 0 8px;
+}
+
+.price-tag span {
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.summary-meta {
+    margin-top: 20px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border-color);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    font-size: 13px;
+}
+
+.meta-row {
+    display: flex;
+    justify-content: space-between;
+}
+
+.meta-row span:first-child {
+    color: var(--text-muted);
+}
+
+.meta-row strong {
+    color: var(--text-main);
+}
+
+.summary-actions {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+    margin: 24px 0 16px;
+}
+
+.syllabus-link {
+    display: block;
+    text-align: center;
+    font-size: 13px;
+    color: var(--primary);
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.content-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.skills-list {
+    margin-top: 20px;
+    padding-inline-start: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.syllabus-box {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    overflow: hidden;
+    scroll-margin-top: 24px;
+}
+
+.syllabus-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 20px 24px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.syllabus-row:last-child {
+    border-bottom: none;
+}
+
+.lesson-num {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--primary);
+}
+
+.lesson-info h3 {
+    font-size: 17px;
+    margin-bottom: 4px;
+}
+
+.lesson-info p {
+    font-size: 13px;
+    color: var(--text-muted);
+}
+
+.outer-iframe {
+    width: 100%;
+    height: 320px;
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    margin-top: 20px;
+    display: block;
+}
+
+.external-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 16px;
+}
+
+.ext-btn {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    padding: 10px 14px;
+    font-size: 14px;
+    color: var(--text-main);
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.ext-btn:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+}
+
+@media (max-width: 1023px) {
+    .course-layout {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+    .summary-card {
+        position: static;
+        order: -1;
+    }
+    .summary-actions {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 639px) {
+    .breadcrumb {
+        padding: 28px 0 16px;
+    }
+    .course-hero h1 {
+        font-size: 30px;
+    }
+    .summary-actions {
+        grid-template-columns: 1fr;
+    }
+    .syllabus-row {
+        padding: 18px;
+        gap: 12px;
+    }
+    .outer-iframe {
+        height: 390px;
+    }
+}

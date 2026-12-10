@@ -1,0 +1,305 @@
+/* قسم المقدمة (Hero) */
+.hero-section {
+    padding: 64px 0;
+    display: grid;
+    grid-template-columns: 1.05fr 1fr;
+    gap: 48px;
+    align-items: center;
+}
+
+.hero-title {
+    font-size: 48px;
+    line-height: 1.3;
+    margin: 20px 0;
+}
+
+.hero-desc {
+    font-size: 18px;
+    color: var(--text-muted);
+    max-width: 520px;
+    margin-bottom: 28px;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.hero-stats {
+    margin-top: 32px;
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+.stat-item strong {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.stat-item span {
+    font-size: 12px;
+    color: var(--text-muted);
+}
+
+/* اللوحة الداكنة */
+.dark-panel-wrapper {
+    position: relative;
+}
+
+.floating-badge {
+    position: absolute;
+    top: -12px;
+    inset-inline-end: 24px;
+    padding: 5px 14px;
+    font-size: 12px;
+}
+
+.dark-panel {
+    background-color: var(--dark-section);
+    border-radius: 24px;
+    padding: 32px;
+    min-height: 360px;
+    color: #FFFFFF;
+    box-shadow: 0 8px 24px rgba(23, 43, 68, 0.08);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.panel-top {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: #CBD5E1;
+}
+
+.tech-chips {
+    display: flex;
+    gap: 12px;
+    margin: 32px 0 24px;
+}
+
+.chip {
+    padding: 12px 16px;
+    border: 1px solid #536579;
+    border-radius: 12px;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.chip.active {
+    background-color: var(--primary);
+    border-color: var(--primary);
+}
+
+.panel-sub {
+    font-size: 14px;
+    color: #CBD5E1;
+    margin-top: 10px;
+}
+
+.white-note {
+    background-color: #FFFFFF;
+    color: var(--text-main);
+    padding: 16px;
+    border-radius: 12px;
+    margin-top: 24px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.green-dot {
+    width: 14px;
+    height: 14px;
+    background-color: var(--primary);
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+/* الأقسام والبطاقات */
+.section-block {
+    padding: 48px 0;
+}
+
+.section-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 32px;
+}
+
+.eyebrow {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--primary);
+    display: block;
+}
+
+.section-head h2 {
+    font-size: 28px;
+    line-height: 1.4;
+}
+
+.section-head p {
+    color: var(--text-muted);
+    margin-top: 8px;
+}
+
+.text-link {
+    color: var(--primary);
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.courses-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.course-card {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.course-card:hover {
+    border-color: var(--primary);
+    box-shadow: 0 8px 24px rgba(23, 43, 68, 0.08);
+}
+
+.course-banner {
+    height: 112px;
+    background-color: var(--bg-light-green);
+    border-radius: 10px;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.course-code {
+    font-size: 30px;
+    font-weight: 700;
+    color: var(--primary);
+}
+
+.course-banner .badge {
+    background-color: #FFFFFF;
+}
+
+.course-card h3 {
+    font-size: 20px;
+}
+
+.course-card p {
+    font-size: 14px;
+    color: var(--text-muted);
+}
+
+.course-meta {
+    margin-top: auto;
+    padding-top: 16px;
+    border-top: 1px solid var(--border-color);
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    color: var(--text-muted);
+}
+
+/* لوحة المهارات */
+.skills-board {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    padding: 24px;
+    min-height: 280px;
+    display: grid;
+    grid-template-columns: repeat(3, 180px);
+    grid-template-rows: repeat(2, 64px);
+    gap: 24px;
+    justify-content: center;
+    align-content: center;
+}
+
+.skill-box {
+    width: 140px;
+    height: 44px;
+    background-color: var(--bg-light-green);
+    color: var(--primary);
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 700;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    place-self: center;
+}
+
+.skill-box.devtools {
+    background-color: var(--dark-section);
+    color: #FFFFFF;
+    justify-self: start;
+    align-self: end;
+}
+
+/* شريط الدعوة */
+.cta-strip {
+    background-color: var(--bg-light-green);
+    border-radius: 16px;
+    padding: 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+/* التجاوب للتابلت والموبايل */
+@media (max-width: 1023px) {
+    .hero-section {
+        grid-template-columns: 1fr;
+        gap: 32px;
+        padding: 48px 0;
+    }
+    .hero-title {
+        font-size: 40px;
+    }
+    .courses-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .skills-board {
+        grid-template-columns: repeat(3, 160px);
+    }
+}
+
+@media (max-width: 639px) {
+    .hero-section {
+        padding: 32px 0;
+    }
+    .hero-title {
+        font-size: 32px;
+    }
+    .courses-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+    .skills-board {
+        grid-template-columns: repeat(2, 120px);
+        grid-template-rows: repeat(3, 64px);
+        gap: 12px;
+        padding: 16px;
+    }
+    .skill-box {
+        width: 108px;
+    }
+    .cta-strip {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
